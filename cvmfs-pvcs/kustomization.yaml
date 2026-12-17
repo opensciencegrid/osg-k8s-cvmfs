@@ -12,4 +12,4 @@ resources:
 - cvmfs-pv-singularity.yaml
 - cvmfs-pv-xenon.yaml
 - cvmfs-pv-igwn-software.yaml
-
+- cvmfs-pv-jlab.yaml
